@@ -6,3 +6,17 @@ Based on: [David Venturi's Data Science Master's Curriculum](https://medium.com/
 Intro to Programming Nanodegree ([Udacity](https://www.udacity.com/course/intro-to-programming-nanodegree--nd000))  
 CS50: Introduction to Computer Science ([Harvard/edX](https://www.edx.org/course/introduction-computer-science-harvardx-cs50x))  
 Mathematics for Computer Science ([MIT](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/))  
+
+## Data Science Core: The fundamentals
+
+Data Analyst Nanodegree ([Udacity](https://www.udacity.com/course/data-analyst-nanodegree--nd002), co-created by Facebook and mongoDB)  
+     - [Intro to Inferential Statistics](https://www.udacity.com/course/intro-to-inferential-statistics--ud201)  
+     - [Intro to Descriptive Statistics](https://www.udacity.com/course/intro-to-descriptive-statistics--ud827)  
+     - [Intro to Data Analysis (Using NumPy and Pandas)](https://www.udacity.com/course/intro-to-data-analysis--ud170)  
+     - [Data Wrangling](https://www.udacity.com/course/data-wrangling-with-mongodb--ud032)  
+     - [SQL for Data Analysis](https://www.udacity.com/course/sql-for-data-analysis--ud198)  
+     - [MongoDB for Data Analysis](https://www.udacity.com/course/data-wrangling-with-mongodb--ud032)  
+     - [Data Analysis with R](https://www.udacity.com/course/data-analysis-with-r--ud651)  
+     - [Intro to Machine Learning](https://www.udacity.com/course/intro-to-machine-learning--ud120)  
+     - [Data Visualization and D3.js](https://www.udacity.com/course/data-visualization-and-d3js--ud507)  
+     - [A/B Testing](https://www.udacity.com/course/ab-testing--ud257)  
